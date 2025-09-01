@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Tareas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <h1>Tus Tareas</h1>
+  <p id="whoami"></p>
+  <button id="logout-btn">Logout</button>
+
+  <h2>Agregar Tarea</h2>
+  <form id="new-task-form">
+    <input id="new-task-title" type="text" placeholder="New task" required />
+    <button type="submit">Agregar</button>
+  </form>
+
+  <h2>Lista</h2>
+  <ul id="task-list"></ul>
+  <p id="empty-state">No hay tareas</p>
+
+  <script type="module" src="/js/tasks.js"></script>
+</body>
+</html>
